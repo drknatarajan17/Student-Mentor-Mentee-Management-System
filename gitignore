@@ -1,0 +1,39 @@
+Python
+
+pycache/ .py[cod] .pyo *.pyd
+
+Virtual environments
+
+venv/ .venv/ env/
+
+IDE
+
+.vscode/ .idea/
+
+OS files
+
+.DS_Store Thumbs.db
+
+Streamlit
+
+.streamlit/secrets.toml
+
+Data (optional: uncomment if you don’t want sample data in Git)
+
+data/*.csv
+
+Logs
+
+*.log
+
+Jupyter
+
+.ipynb_checkpoints/
+
+Build
+
+build/ dist/ *.egg-info/
+
+Environment variables
+
+.env
