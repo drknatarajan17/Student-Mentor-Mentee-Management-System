@@ -1,4 +1,4 @@
-# 🎓 Student Success & Mentoring Portal
+# 🎓 Student Mentoring Portal
 
 ## Overview
 
